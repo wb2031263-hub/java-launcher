@@ -1,0 +1,12 @@
+# Official Release SHA-256 Checksums — Java Launcher v1.0.0
+#
+# Before uploading your release to GitHub Releases, generate the real SHA-256 hash
+# of your built executable / archive using PowerShell:
+#
+#   Get-FileHash .\dist\JavaLauncher\JavaLauncher.exe -Algorithm SHA256
+#   Get-FileHash .\JavaLauncher-v1.0.0-windows.zip -Algorithm SHA256
+#
+# Replace the placeholders below with your actual hashes and commit this file:
+
+JavaLauncher.exe                    : <PASTE_SHA256_HASH_HERE>
+JavaLauncher-v1.0.0-windows.zip     : <PASTE_SHA256_HASH_HERE>
